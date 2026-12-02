@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 8px;
+    background: #ffffff;
+    font-family: "Times New Roman", serif;
+}
+
+.banner {
+    width: 820px;
+    margin: 0;
+    padding: 28px 36px;
+    background: linear-gradient(150deg, #C9A227, #A8861B);
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.banner h1 {
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-size: 26px;
+    line-height: 1.2;
+    text-align: center;
+    text-shadow: 3px 2px 3px rgba(0, 0, 0, 0.5);
+}
+
+.banner img {
+    float: right;
+    width: 280px;
+    height: 255px;
+    margin: 0 0 18px 18px;
+    border: 3px solid rgb(255, 255, 255);
+    border-radius: 4px;
+    object-fit: cover;
+}
