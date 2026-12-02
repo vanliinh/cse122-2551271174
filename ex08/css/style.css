@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    color: #333333;
+    background: #eaf1fa;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.cong-thong-tin {
+    width: 980px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 12px;
+    background: #ffffff;
+    box-shadow: 0 0 12px rgba(30, 75, 120, 0.12);
+}
+
+.dau-trang h1 {
+    margin: 0;
+    padding: 8px 12px 12px;
+    border-bottom: 2px solid #1668c1;
+    color: #1668c1;
+    font-size: 26px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+}
+
+.menu-chuyen-muc {
+    padding: 14px 12px;
+    background: #f3f8fe;
+}
+
+.menu-chuyen-muc h2 {
+    margin: 0 0 10px;
+    color: #777777;
+    font-size: 11px;
+    font-weight: normal;
+    text-transform: uppercase;
+}
+
+.menu-chuyen-muc a {
+    display: block;
+    margin: 8px 0;
+    color: #1668c1;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.menu-chuyen-muc a:hover,
+.menu-chuyen-muc a:focus {
+    text-decoration: underline;
+}
+
+.noi-dung-chinh {
+    min-width: 0;
+    padding: 12px;
+}
+
+.chuyen-muc {
+    margin-bottom: 18px;
+    scroll-margin-top: 12px;
+}
+
+.chuyen-muc > h2 {
+    margin: 0 0 8px;
+    padding: 7px 10px;
+    color: #ffffff;
+    background: #1668c1;
+    font-size: 15px;
+}
+
+.bai-viet {
+    display: flex;
+    min-height: 92px;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 0;
+    border-bottom: 1px dashed #d7dfe8;
+}
+
+.bai-viet > div {
+    min-width: 0;
+}
+
+.bai-viet h3 {
+    margin: 0 0 5px;
+    color: #1668c1;
+    font-size: 14px;
+}
+
+.bai-viet p {
+    margin: 0;
+    color: #555555;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.bai-viet img {
+    display: block;
+    flex: 0 0 140px;
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+}
+
+.ve-dau-trang {
+    display: inline-block;
+    margin-top: 8px;
+    color: #1668c1;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.ve-dau-trang:hover,
+.ve-dau-trang:focus {
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 12px;
+    }
+
+    .cong-thong-tin {
+        padding: 8px;
+    }
+
+    .dau-trang h1 {
+        font-size: 22px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-chuyen-muc {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 12px;
+        align-items: center;
+    }
+
+    .menu-chuyen-muc h2 {
+        flex-basis: 100%;
+        margin-bottom: 4px;
+    }
+
+    .menu-chuyen-muc a {
+        margin: 4px 0;
+    }
+
+    .noi-dung-chinh {
+        padding: 12px 4px;
+    }
+
+    .bai-viet {
+        gap: 10px;
+    }
+
+    .bai-viet img {
+        flex-basis: 100px;
+        width: 100px;
+    }
+}
