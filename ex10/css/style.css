@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    color: #263445;
+    background: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-trang {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.the-form {
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(27, 49, 75, 0.16);
+}
+
+.dau-form {
+    padding: 20px 26px;
+    color: #ffffff;
+    background: #0f766e;
+}
+
+.dau-form h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+}
+
+.dau-form p {
+    margin: 0;
+    font-size: 13px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.truong {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.truong label {
+    color: #34465c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.truong input,
+.truong select,
+.truong textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 9px 10px;
+    color: #222222;
+    background: #ffffff;
+    border: 1px solid #d5deea;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 13px;
+}
+
+.truong input:focus,
+.truong select:focus,
+.truong textarea:focus {
+    border-color: #0f766e;
+    outline: 2px solid rgba(15, 118, 110, 0.15);
+}
+
+.truong textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.dong-dong-y {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: center;
+    font-size: 13px;
+}
+
+.dong-dong-y input {
+    justify-self: end;
+    accent-color: #0f766e;
+}
+
+.dong-dong-y label {
+    justify-self: center;
+}
+
+.cac-nut {
+    display: flex;
+    gap: 10px;
+}
+
+.cac-nut button {
+    padding: 9px 16px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    color: #ffffff;
+    background: #0f766e;
+}
+
+.nut-gui:hover {
+    background: #0b625c;
+}
+
+.nut-nhap-lai {
+    color: #34465c;
+    background: #e2e8f0;
+}
+
+.nut-nhap-lai:hover {
+    background: #cbd5e1;
+}
+
+@media (max-width: 560px) {
+    .dau-form,
+    form {
+        padding: 18px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .dong-dong-y {
+        display: flex;
+        align-items: flex-start;
+    }
+}
