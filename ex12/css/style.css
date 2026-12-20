@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    background-color: #f4f6f8;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+    text-align: center;
+}
+
+.to-lich {
+    border: 1px solid #ccc;
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 18px 16px;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 4px 0;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    font-weight: 600;
+    margin: 16px 0;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+#form-lich {
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 14px 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+}
+
+.nhom-nhap label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.nhom-nhap input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+    color: #111827;
+}
+
+.nhom-nhap input:focus {
+    outline: none;
+    border-color: #1565C0;
+}
+
+.nut-in {
+    background: #546e7a;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.25;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    min-width: 56px;
+}
+
+.nut-in:hover {
+    background: #37474f;
+}
