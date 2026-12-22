@@ -1,0 +1,137 @@
+:root {
+    --nen-trang-1: #1e293b;
+    --nen-trang-2: #0f172a;
+    --nen-vo: #111827;
+    --nen-man-hinh: #022c22;
+    --chu-man-hinh: #4ade80;
+    --nut-so: #25313f;
+    --nut-phep: #0d6efd;
+    --nut-xoa: #dc2626;
+    --nut-bang: #16a34a;
+    --chu-nut: #ffffff;
+    --bo-goc-vo: 16px;
+    --bo-goc-nut: 10px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--nen-trang-1), var(--nen-trang-2));
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background: var(--nen-vo);
+    border-radius: var(--bo-goc-vo);
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    background: var(--nen-man-hinh);
+    color: var(--chu-man-hinh);
+    font-family: "Consolas", "Courier New", monospace;
+    text-align: right;
+    border-radius: var(--bo-goc-nut);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    min-height: 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    word-break: break-all;
+}
+
+.phep-tinh {
+    font-size: 15px;
+    min-height: 22px;
+    opacity: 0.85;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.ban-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.nut {
+    height: 54px;
+    border: none;
+    border-radius: var(--bo-goc-nut);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--chu-nut);
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+.nut:hover {
+    filter: brightness(1.12);
+}
+
+.nut:active {
+    transform: scale(0.96);
+}
+
+.nut:focus-visible {
+    outline: 2px solid var(--chu-man-hinh);
+    outline-offset: 2px;
+}
+
+.nut-so {
+    background: var(--nut-so);
+}
+
+.nut-khong {
+    grid-column: span 2;
+}
+
+.nut-phep {
+    background: var(--nut-phep);
+}
+
+.nut-xoa {
+    background: var(--nut-xoa);
+}
+
+.nut-bang {
+    background: var(--nut-bang);
+}
+
+@media (max-width: 400px) {
+    .may-tinh {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+
+    .ban-phim {
+        gap: 8px;
+    }
+
+    .nut {
+        height: 48px;
+        font-size: 18px;
+    }
+}
