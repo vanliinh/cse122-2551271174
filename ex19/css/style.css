@@ -95,3 +95,14 @@ body {
         font-size: 23px;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .khung-trang {
+        box-shadow: none;
+    }
+}
