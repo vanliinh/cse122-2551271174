@@ -17,7 +17,7 @@
 }
 
 body {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Times New Roman", Cambria, "Noto Serif", "Liberation Serif", serif;
     background: var(--nen-trang);
     color: var(--chu-chinh);
     min-height: 100vh;
