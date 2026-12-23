@@ -189,3 +189,10 @@ body {
         font-size: 23px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .nut-chon {
+        transition: none;
+    }
+}
