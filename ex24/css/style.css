@@ -11,6 +11,7 @@
     --chu-noi-dung: #475569;
     --chu-phu: #64748b;
     --nen-nut: #f1f5f9;
+    --chu-nut-chinh: #ffffff;
     --bo-goc-the: 14px;
 }
 
@@ -162,7 +163,7 @@ body {
 
 .plan.hot .nut-chon {
     background: var(--mau-chinh);
-    color: var(--nen-the);
+    color: var(--chu-nut-chinh);
 }
 
 .plan.hot .nut-chon:hover {
@@ -194,5 +195,20 @@ body {
     .plan,
     .nut-chon {
         transition: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-trang: #0f172a;
+        --nen-khung: #111827;
+        --nen-the: #1e293b;
+        --vien: #334155;
+        --nen-nhan: #312e81;
+        --chu-dam: #f8fafc;
+        --chu-tieu-de: #f1f5f9;
+        --chu-noi-dung: #cbd5e1;
+        --chu-phu: #94a3b8;
+        --nen-nut: #334155;
     }
 }
