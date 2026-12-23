@@ -186,3 +186,10 @@ body {
         font-size: 13px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .khung-anh img,
+    .nut {
+        transition: none;
+    }
+}
