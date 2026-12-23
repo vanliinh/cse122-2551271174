@@ -123,3 +123,14 @@ h1 span {
         font-size: 25px;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .trang-bai {
+        box-shadow: none;
+    }
+}
