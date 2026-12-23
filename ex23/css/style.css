@@ -103,3 +103,9 @@ body {
         font-size: 22px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh img {
+        transition: none;
+    }
+}
