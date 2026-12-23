@@ -194,3 +194,9 @@ body {
         padding: 16px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .menu li a {
+        transition: none;
+    }
+}
