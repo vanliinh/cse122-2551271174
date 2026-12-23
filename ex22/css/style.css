@@ -133,3 +133,13 @@ body.toi .cham-tron {
         padding: 14px 16px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .cong-gat,
+    .cham-tron,
+    .the,
+    .the h2 {
+        transition: none;
+    }
+}
