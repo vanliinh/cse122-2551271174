@@ -1,7 +1,18 @@
+:root {
+  --sidebar-width: 230px;
+  --progress-height: 6px;
+}
+
 .sidebar {
-  width: 230px;
+  width: var(--sidebar-width);
 }
 
 .progress {
-  --bs-progress-height: 6px;
+  --bs-progress-height: var(--progress-height);
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
 }

@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bài 30 - Bảng điều khiển quản trị Admin Dashboard</title>
+  <meta name="description" content="Bảng điều khiển quản trị học phần Web (CSE.TLU Admin Dashboard) xây dựng bằng Bootstrap 6.">
+  <title>CSE.TLU Admin — Bảng điều khiển quản trị</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body class="bg-1">
   <div class="container-fluid px-0">
     <div class="row g-0 min-vh-100">
       <!-- Thanh bên trái (Sidebar) -->
-      <aside class="sidebar bg-inverse fg-white p-5">
+      <aside class="sidebar bg-inverse fg-white p-5" aria-label="Menu quản trị">
         <h5 class="fw-bold border-bottom pb-3">CSE.TLU Admin</h5>
         <ul class="nav flex-column gap-1 mt-5">
           <li class="nav-item">
@@ -41,7 +41,7 @@
       <!-- Khu vực nội dung chính -->
       <main class="col p-7">
         <!-- Thanh tiêu đề đầu trang -->
-        <div class="d-flex justify-content-between align-items-center mb-7">
+        <div class="d-flex justify-content-between align-items-center mb-7 flex-wrap gap-3">
           <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
           <button type="button" class="btn-solid theme-primary btn-sm">+ Thêm bài tập</button>
         </div>
@@ -124,5 +124,7 @@
       </main>
     </div>
   </div>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
