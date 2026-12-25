@@ -1,1 +1,7 @@
-/* Tùy chỉnh bổ sung cho Bài 29 (nếu cần) */
+:root {
+  --table-min-width: 600px;
+}
+
+.table {
+  min-width: var(--table-min-width);
+}
