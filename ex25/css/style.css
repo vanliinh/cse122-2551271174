@@ -1,4 +1,8 @@
+:root {
+  --card-img-height: 180px;
+}
+
 .card-img-top {
-  height: 180px;
+  height: var(--card-img-height);
   object-fit: cover;
 }
