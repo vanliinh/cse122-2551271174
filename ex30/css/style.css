@@ -5,6 +5,7 @@
 
 .sidebar {
   width: var(--sidebar-width);
+  flex: 0 0 auto;
 }
 
 .progress {
