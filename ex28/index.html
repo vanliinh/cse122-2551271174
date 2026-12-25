@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bài 28 - Trình chiếu ảnh Carousel &amp; Tabs</title>
+  <meta name="description" content="Trang khám phá điểm đến du lịch Việt Nam với Bootstrap 6 Carousel và thanh chuyển đổi Nav Pills Tabs.">
+  <title>Khám phá điểm đến — Carousel &amp; Tabs</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body class="bg-1 py-7">
-  <div class="container">
+  <main class="container">
     <h1 class="text-center fg-primary fw-bold mb-7">Khám phá điểm đến</h1>
 
     <!-- Bộ trình chiếu ảnh Carousel -->
     <div id="trinh" class="carousel carousel-overlay slide rounded overflow-hidden shadow" data-bs-autoplay="true">
       <div class="carousel-inner">
         <div class="carousel-item active position-relative">
-          <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long">
+          <img src="images/1-vinh-ha-long.jpg" class="d-block w-100" alt="Vịnh Hạ Long" width="1280" height="855">
           <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
             <h5>Vịnh Hạ Long</h5>
             <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
@@ -24,7 +24,7 @@
         </div>
 
         <div class="carousel-item position-relative">
-          <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng">
+          <img src="images/2-son-doong.jpg" class="d-block w-100" alt="Hang Sơn Đoòng" width="768" height="1024" loading="lazy">
           <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
             <h5>Hang Sơn Đoòng</h5>
             <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
@@ -32,7 +32,7 @@
         </div>
 
         <div class="carousel-item position-relative">
-          <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc">
+          <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100" alt="Thác Bản Giốc" width="1280" height="960" loading="lazy">
           <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
             <h5>Thác Bản Giốc</h5>
             <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
@@ -93,6 +93,8 @@
         Trọn gói 4.900.000đ/người (đã bao gồm vé tham quan, khách sạn và xe đưa đón).
       </div>
     </div>
-  </div>
+  </main>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
