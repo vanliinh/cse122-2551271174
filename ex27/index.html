@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bài 27 - Danh lam thắng cảnh với Card, Dialog &amp; Accordion</title>
+  <meta name="description" content="Trang giới thiệu danh lam thắng cảnh Việt Nam kết hợp Bootstrap 6 Card, Dialog và Accordion.">
+  <title>Danh lam thắng cảnh Việt Nam</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body class="bg-1 py-7">
-  <div class="container">
+  <main class="container">
     <h2 class="text-center fg-danger fw-bold mb-7">Danh lam thắng cảnh</h2>
 
     <!-- Lưới 3 thẻ địa danh -->
-    <div class="row g-7">
+    <section class="row g-7" aria-label="Danh sách địa danh">
       <div class="sm:col-6 lg:col-4">
-        <div class="card h-100 shadow-sm">
-          <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng">
+        <article class="card h-100 shadow-sm">
+          <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng" width="768" height="1024" loading="lazy">
           <div class="card-body">
             <h5 class="card-title">Hang Sơn Đoòng</h5>
             <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
@@ -31,12 +31,12 @@
               Chi tiết
             </button>
           </div>
-        </div>
+        </article>
       </div>
 
       <div class="sm:col-6 lg:col-4">
-        <div class="card h-100 shadow-sm">
-          <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long">
+        <article class="card h-100 shadow-sm">
+          <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long" width="1280" height="853" loading="lazy">
           <div class="card-body">
             <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
             <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
@@ -51,12 +51,12 @@
               Chi tiết
             </button>
           </div>
-        </div>
+        </article>
       </div>
 
       <div class="sm:col-6 lg:col-4">
-        <div class="card h-100 shadow-sm">
-          <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha">
+        <article class="card h-100 shadow-sm">
+          <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha" width="1280" height="763" loading="lazy">
           <div class="card-body">
             <h5 class="card-title">Động Phong Nha</h5>
             <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
@@ -71,9 +71,9 @@
               Chi tiết
             </button>
           </div>
-        </div>
+        </article>
       </div>
-    </div>
+    </section>
 
     <!-- Khối Câu hỏi thường gặp (Accordion) -->
     <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
@@ -101,10 +101,10 @@
         </div>
       </details>
     </div>
-  </div>
+  </main>
 
   <!-- Hộp thoại chi tiết (Dialog) -->
-  <dialog class="dialog" id="md">
+  <dialog class="dialog" id="md" aria-labelledby="mdTitle">
     <div class="dialog-header">
       <h5 class="dialog-title" id="mdTitle">Chi tiết địa danh</h5>
       <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Đóng"></button>
@@ -115,17 +115,20 @@
     </div>
   </dialog>
 
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script type="module">
     const md = document.getElementById('md');
     const mdTitle = document.getElementById('mdTitle');
     const mdBody = document.getElementById('mdBody');
 
-    md.addEventListener('show.bs.dialog', (event) => {
-      const btn = event.relatedTarget;
-      if (!btn) return;
-      mdTitle.textContent = btn.getAttribute('data-title') || '';
-      mdBody.textContent = btn.getAttribute('data-info') || '';
-    });
+    if (md && mdTitle && mdBody) {
+      md.addEventListener('show.bs.dialog', (event) => {
+        const btn = event.relatedTarget;
+        if (!btn) return;
+        mdTitle.textContent = btn.getAttribute('data-title') || '';
+        mdBody.textContent = btn.getAttribute('data-info') || '';
+      });
+    }
   </script>
 </body>
 </html>
